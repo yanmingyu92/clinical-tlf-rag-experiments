@@ -1,0 +1,29 @@
+{
+  "methods": {
+    "LLM_DIRECT": {
+      "description": "Direct LLM generation without retrieval",
+      "files": [],
+      "baseline": true
+    },
+    "LLM_RAG_VECTOR": {
+      "description": "Standard vector similarity-based RAG",
+      "files": [],
+      "baseline": false
+    },
+    "RAG_QUERY_EXPANSION": {
+      "description": "RAG with clinical term expansion",
+      "files": [],
+      "baseline": false
+    },
+    "RAG_ADAPTIVE_CONTEXT": {
+      "description": "RAG with dynamic context sizing",
+      "files": [],
+      "baseline": false
+    },
+    "RAG_HYBRID_RERANK": {
+      "description": "Advanced RAG with hybrid retrieval and reranking",
+      "files": [],
+      "baseline": false
+    }
+  }
+}

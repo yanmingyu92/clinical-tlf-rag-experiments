@@ -1,0 +1,7 @@
+{
+  "query_id": "Q001",
+  "complexity_level": 2,
+  "text": "Generate a demographics table showing age, gender, and race distribution across treatment groups",
+  "expected_template": "14.1.1",
+  "therapeutic_area": "CNS"
+}

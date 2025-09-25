@@ -1,0 +1,33 @@
+{
+  "llm_providers": {
+    "openai": {
+      "api_key": "YOUR_OPENAI_API_KEY",
+      "model": "gpt-4",
+      "max_tokens": 4000,
+      "temperature": 0.1
+    },
+    "anthropic": {
+      "api_key": "YOUR_ANTHROPIC_API_KEY", 
+      "model": "claude-3-sonnet-20240229",
+      "max_tokens": 4000,
+      "temperature": 0.1
+    },
+    "deepseek": {
+      "api_key": "YOUR_DEEPSEEK_API_KEY",
+      "model": "deepseek-chat",
+      "max_tokens": 4000,
+      "temperature": 0.1
+    }
+  },
+  "experiment_settings": {
+    "methods": ["LLM_DIRECT", "LLM_RAG_VECTOR", "RAG_QUERY_EXPANSION", "RAG_ADAPTIVE_CONTEXT", "RAG_HYBRID_RERANK"],
+    "complexity_levels": [1, 2, 3, 4, 5],
+    "evaluation_dimensions": ["content_accuracy", "structure_quality", "completeness", "regulatory_compliance"],
+    "statistical_significance_level": 0.05
+  },
+  "vector_db_settings": {
+    "embedding_model": "BAAI/bge-base-en-v1.5",
+    "similarity_threshold": 0.7,
+    "max_retrieved_docs": 10
+  }
+}

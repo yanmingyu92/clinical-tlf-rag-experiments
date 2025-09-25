@@ -1,0 +1,23 @@
+{
+  "template_id": "14.1.1",
+  "title": "Demographics and Baseline Characteristics",
+  "category": "demographics",
+  "complexity_level": 2,
+  "structure": {
+    "columns": [
+      "Parameter",
+      "Treatment Group",
+      "Control Group",
+      "Total"
+    ],
+    "sections": [
+      "Demographics",
+      "Baseline Characteristics",
+      "Medical History"
+    ]
+  },
+  "regulatory_requirements": [
+    "FDA CSR Section 14.1.1",
+    "ICH E3 Guidelines"
+  ]
+}

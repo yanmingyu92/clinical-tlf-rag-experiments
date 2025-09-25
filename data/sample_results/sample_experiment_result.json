@@ -1,0 +1,19 @@
+{
+  "experiment_id": "EXP_001",
+  "method": "RAG_HYBRID_RERANK",
+  "provider": "example_llm",
+  "query_id": "Q001",
+  "template_id": "14.1.1",
+  "overall_score": 85.7,
+  "evaluation_scores": {
+    "content_accuracy": 88.2,
+    "structure_quality": 87.1,
+    "completeness": 84.5,
+    "regulatory_compliance": 83.2
+  },
+  "execution_time": 2.34,
+  "token_usage": {
+    "input": 1250,
+    "output": 890
+  }
+}
